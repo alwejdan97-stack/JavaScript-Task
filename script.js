@@ -88,7 +88,7 @@ async function getAllAlbums(){
     try{
     const response = await fetch(`https://jsonplaceholder.typicode.com/albums`);
     const data = await response.json();
-    console.log("All Albums: " + data);
+    console.log("All Albums: " , data);
     const list = document.getElementById("album-list");
     for(const album of data){
         const li= document.createElement("li");
@@ -121,7 +121,7 @@ async function getAllPhotos(){
     try{
     const response = await fetch(`https://jsonplaceholder.typicode.com/photos`);
     const data = await response.json();
-    console.log("All Photos: " + data);
+    console.log("All Photos: " , data);
     const list = document.getElementById("photo-list");
     for(const photo of data){
         const li= document.createElement("li");
@@ -154,7 +154,7 @@ async function getAllTodos(){
     try{
     const response = await fetch(`https://jsonplaceholder.typicode.com/todos`);
     const data = await response.json();
-    console.log("All Todos: " + data);
+    console.log("All Todos: " , data);
     const list = document.getElementById("todo-list");
     for(const todo of data){
         const li= document.createElement("li");
@@ -187,7 +187,7 @@ async function getAllUsers(){
     try{
     const response = await fetch(`https://jsonplaceholder.typicode.com/users`);
     const data = await response.json();
-    console.log("All Users: " + data);
+    console.log("All Users: " , data);
     const list = document.getElementById("user-list");
     for(const user of data){
         const li= document.createElement("li");
